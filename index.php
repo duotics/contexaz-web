@@ -33,7 +33,7 @@ if ($ruta === 'index.php' || (($linea || $ruta === 'ordenar') && !str_ends_with(
     exit;
 }
 $vista = $linea ? 'linea' : (['' => 'portada', 'ordenar' => 'ordenar'][$ruta] ?? 'error');
-if ($vista === 'ordenar') { // armador completo: existe, pero no se enlaza ni se indexa
+if ($vista === 'ordenar' || es_demo()) { // el armador completo no se enlaza ni se indexa; un demo, tampoco
     header('X-Robots-Tag: noindex, nofollow');
 }
 if ($vista === 'error') {

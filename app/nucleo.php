@@ -14,6 +14,9 @@ function dato(string $nombre): array
         if (!$cache[$nombre]) {
             error_log("Contexaz: no se pudo leer data/$nombre.json");
         }
+        if ($nombre === 'sitio' && es_demo()) {
+            $cache[$nombre]['url'] = rtrim(config('url'), '/') . '/';
+        }
     }
     return $cache[$nombre];
 }
@@ -24,6 +27,12 @@ function config(string $clave): string
     static $c = null;
     $c ??= is_file(RAIZ . '/config.php') ? (array) require RAIZ . '/config.php' : [];
     return (string) ($c[$clave] ?? '');
+}
+
+/** Fuera de producción, config.php lleva la dirección de ese sitio: los enlaces la usan y nada se indexa. */
+function es_demo(): bool
+{
+    return config('url') !== '';
 }
 
 function e(?string $t): string

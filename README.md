@@ -22,6 +22,9 @@ PHP 8.2+ simple, sin base de datos, composer ni librerías. Funciona igual en la
 ## Formulario
 Copia `config.example.php` a `config.php` y pon las claves de Cloudflare Turnstile. Sin claves, el formulario no se muestra y queda WhatsApp.
 
+## Demo
+En un servidor de pruebas, pon su dirección en `url` de `config.php`. Los enlaces y los mensajes la usan, y todas las páginas llevan `noindex`. En producción se deja vacía.
+
 ## Reglas
 - La CSP no permite estilos ni scripts en línea.
 - Solo datos confirmados por Contexaz: sin precios, plazos, mínimos ni garantías inventados.

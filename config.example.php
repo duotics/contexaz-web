@@ -7,4 +7,6 @@ return [
     'correo_destino' => '',
     // Remitente del mismo dominio, para que el correo no caiga en spam
     'correo_remitente' => 'web@contexaz.net',
+    // Solo fuera de producción (demo): dirección completa del sitio. Con ella los enlaces apuntan ahí y nada se indexa.
+    'url' => '',
 ];

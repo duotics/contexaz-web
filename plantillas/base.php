@@ -14,6 +14,9 @@ $turnstile = config('turnstile_sitio');
 <?php if ($vista === 'error' || $vista === 'ordenar'): ?>
 <meta name="robots" content="noindex, nofollow">
 <?php else: ?>
+<?php if (es_demo()): ?>
+<meta name="robots" content="noindex, nofollow">
+<?php endif; ?>
 <meta name="description" content="<?= e($meta['descripcion']) ?>">
 <link rel="canonical" href="<?= e($canonica) ?>">
 <meta property="og:type" content="website">
