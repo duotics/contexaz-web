@@ -1,0 +1,80 @@
+[
+  { "id": "uniformes-escolares", "corto": "Escolar", "nombre": "Uniformes escolares",
+    "frase": "Del primer día de inicial al último de bachillerato.",
+    "texto": "Confeccionamos el uniforme de diario y el de educación física para instituciones educativas de todas las edades.",
+    "diseno": "polo.corta.polo.pantalon.liso.ffffff.ffffff.b3202c.1a2c5b.0", "pecho": "ESCUELA", "giro": -0.38,
+    "titulo": "Uniformes escolares en Azogues | Contexaz",
+    "descripcion": "Uniformes escolares hechos en Azogues: polos, pantalones, calentadores y uniforme de educación física con el escudo bordado. Cotiza por WhatsApp.",
+    "entrada": "Hacemos uniformes para escuelas, colegios y centros de educación inicial. Trabajamos con los colores de la institución y bordamos o sublimamos su escudo.",
+    "prendas": ["Polos y camisetas con el escudo", "Camisas y blusas", "Pantalones", "Chompas y calentadores", "Uniforme de educación física"],
+    "detalle": ["El escudo se borda con máquinas computarizadas, así que sale igual en todas las prendas.", "Podemos partir del uniforme que ya usa la institución o diseñar uno nuevo contigo.", "Si ya tienes el listado de tallas por estudiante, envíalo junto con el pedido."],
+    "preguntas": [
+      { "p": "¿Pueden copiar el uniforme que ya usa nuestra institución?", "r": "Sí. Envíanos fotos de las prendas, los colores y el escudo por WhatsApp, y lo revisamos contigo antes de confeccionar." },
+      { "p": "¿Con qué escuelas y colegios de Azogues han trabajado?", "r": "Entre nuestros clientes están las unidades educativas Luis Cordero, Luis Rogerio González, Juan Bautista Vásquez y UNE, y la escuela Dolores Sucre, además de centros de educación inicial." }
+    ] },
+  { "id": "uniformes-deportivos", "corto": "Deportivo", "nombre": "Uniformes deportivos",
+    "frase": "Que se note quién juega.",
+    "texto": "Camisetas y pantalonetas sublimadas con el diseño, los colores, el nombre y el número de cada jugador.",
+    "diseno": "camiseta.corta.redondo.short.degrade.5b1fa6.5b1fa6.ff2f7e.231043.0", "pecho": "", "espalda": "10", "giro": 0.42,
+    "titulo": "Uniformes deportivos sublimados en Azogues | Contexaz",
+    "descripcion": "Uniformes deportivos sublimados en Azogues para equipos, clubes y campeonatos: camiseta, pantaloneta, nombre y número. Diseña el tuyo en 3D y cotiza.",
+    "entrada": "Vestimos equipos, clubes, barrios y empresas que compiten. Con el sublimado, el diseño queda en la tela: no se siente al tacto y permite degradados y todos los colores que quieras.",
+    "prendas": ["Camisetas de manga corta y larga", "Pantalonetas", "Camisetas para correr y entrenar", "Chompas de presentación"],
+    "detalle": ["Cada camiseta puede llevar un nombre y un número distintos.", "El escudo del equipo se sublima con el diseño o se borda aparte.", "Si no tienes diseño, usa el armador de esta página como punto de partida."],
+    "preguntas": [
+      { "p": "¿Qué es el sublimado?", "r": "Es una técnica que pasa la tinta a la tela con calor. El dibujo queda dentro de la fibra, por eso no se siente al tacto y permite degradados y muchos colores a la vez." },
+      { "p": "¿Cada jugador puede llevar su nombre y su número?", "r": "Sí. Envíanos la lista con nombre, número y talla de cada jugador, y la usamos para confeccionar." }
+    ] },
+  { "id": "uniformes-corporativos", "corto": "Corporativo", "nombre": "Uniformes corporativos",
+    "frase": "Tu marca, bien puesta.",
+    "texto": "Polos, camisas y chompas con tu logo bordado, para que tu equipo se reconozca en la oficina, el local y la calle.",
+    "diseno": "polo.corta.polo.pantalon.hombros.111821.111821.ff5f00.b9a27c.0", "pecho": "TU LOGO", "giro": 0.34,
+    "titulo": "Uniformes corporativos en Azogues con tu logo | Contexaz",
+    "descripcion": "Uniformes para empresas en Azogues: polos, camisas y chompas con el logo bordado o sublimado. Elige colores en 3D y pide tu cotización por WhatsApp.",
+    "entrada": "Hacemos uniformes para empresas y locales comerciales. Partimos de los colores de tu marca y te asesoramos en la imagen, desde la primera idea hasta la producción completa.",
+    "prendas": ["Polos bordadas", "Camisas y blusas", "Chompas y casacas", "Pantalones"],
+    "detalle": ["Basta con que nos envíes tu logo; lo preparamos para bordar o sublimar.", "Un mismo pedido puede combinar varias prendas: por ejemplo, polos, casacas y pantalones.", "Podemos anotar nombre, talla y departamento de cada persona."],
+    "preguntas": [
+      { "p": "¿Conviene bordar o sublimar el logo?", "r": "El bordado tiene relieve y suele usarse en polos, camisas y chompas. El sublimado sirve para diseños grandes, con muchos colores o degradados. Te recomendamos uno según la prenda y tu logo." },
+      { "p": "¿Puedo pedir prendas distintas en un solo pedido?", "r": "Sí. Cuéntanos qué prendas necesitas y las cotizamos juntas." }
+    ] },
+  { "id": "uniformes-medicos", "corto": "Médico", "nombre": "Uniformes médicos",
+    "frase": "Para turnos largos.",
+    "texto": "Uniformes para consultorio, quirófano y enfermería, con tu nombre o el de tu clínica bordado.",
+    "diseno": "medica.corta.v.pantalon.liso.0f7c86.0f7c86.0a4f57.0f7c86.0", "pecho": "DRA. ANA", "giro": -0.34,
+    "titulo": "Uniformes médicos en Azogues: quirófano y enfermería | Contexaz",
+    "descripcion": "Uniformes médicos hechos en Azogues para consultorio, quirófano y enfermería, con nombre o logo bordado. Elige el color en 3D y cotiza por WhatsApp.",
+    "entrada": "Confeccionamos vestimenta médica para profesionales, clínicas, consultorios y personal de enfermería. Tú eliges el color y nosotros bordamos el nombre o el logo.",
+    "prendas": ["Blusas de cuello en V con bolsillos", "Pantalones", "Vestimenta para quirófano", "Uniformes de enfermería"],
+    "detalle": ["Puedes usar un color distinto por área o por especialidad.", "El nombre de cada profesional se borda en el pecho.", "También atendemos pedidos con asesoría: cuéntanos cómo trabajas y te proponemos el modelo."],
+    "preguntas": [
+      { "p": "¿Bordan el nombre de cada profesional?", "r": "Sí. Envíanos la lista con el nombre tal como debe ir bordado, la talla y el color de cada persona." },
+      { "p": "¿Hacen uniformes para toda una clínica?", "r": "Sí. Atendemos a profesionales independientes y también a clínicas y consultorios completos." }
+    ] },
+  { "id": "ropa-de-trabajo", "corto": "Trabajo", "nombre": "Ropa de trabajo", "hecho": "hecha",
+    "frase": "Hecha para que te vean.",
+    "texto": "Casacas, camisetas y pantalones para obra, taller y campo, con cintas reflectivas si las necesitas.",
+    "diseno": "casaca.larga.polo.pantalon.hombros.3a4149.3a4149.d9f03a.3a4149.1", "pecho": "", "giro": 0.36,
+    "titulo": "Ropa de trabajo en Azogues con cintas reflectivas | Contexaz",
+    "descripcion": "Ropa de trabajo hecha en Azogues: casacas, camisetas y pantalones con cintas reflectivas y el logo de tu empresa. Ármala en 3D y cotiza por WhatsApp.",
+    "entrada": "Hacemos ropa de trabajo para talleres, obras, industria y campo. Elige los colores de tu empresa, agrega cintas reflectivas y pon tu logo.",
+    "prendas": ["Casacas con cierre", "Camisetas de manga larga", "Polos", "Pantalones", "Prendas con cintas reflectivas"],
+    "detalle": ["Las cintas reflectivas pueden ir en torso, mangas y piernas.", "Combina dos colores para distinguir áreas o cuadrillas.", "Si tu empresa exige una norma de seguridad concreta, dínoslo al cotizar para revisarla."],
+    "preguntas": [
+      { "p": "¿Pueden poner cintas reflectivas?", "r": "Sí, en casacas, camisetas y pantalones. Si necesitas cumplir una norma específica, indícanosla al pedir la cotización." },
+      { "p": "¿Pueden usar los colores de mi empresa?", "r": "Sí. En el armador puedes elegir un color para el cuerpo, otro para las mangas y otro para los detalles." }
+    ] },
+  { "id": "uniformes-de-cocina", "corto": "Cocina", "nombre": "Uniformes de cocina",
+    "frase": "El primer plato entra por los ojos.",
+    "texto": "Filipinas y camisas para cocina, restaurantes y cafeterías, con color y detalles propios.",
+    "diseno": "filipina.larga.alto.pantalon.liso.fbfaf7.fbfaf7.111821.111821.0", "pecho": "CHEF", "giro": -0.36,
+    "titulo": "Uniformes de cocina y chef en Azogues | Contexaz",
+    "descripcion": "Uniformes de cocina hechos en Azogues: filipinas de chef, camisas y pantalones para restaurantes y cafeterías, con tu logo bordado. Cotiza por WhatsApp.",
+    "entrada": "Vestimos cocinas, restaurantes y cafeterías. La filipina puede ser blanca y clásica, o llevar los colores de tu local.",
+    "prendas": ["Filipinas de chef", "Camisas y polos para salón", "Pantalones"],
+    "detalle": ["Cuello y puños pueden ir en un color distinto.", "El logo del local o el nombre del chef se bordan en el pecho.", "Cocina y salón pueden llevar prendas distintas con los mismos colores."],
+    "preguntas": [
+      { "p": "¿La filipina tiene que ser blanca?", "r": "No. Puedes elegir el color del cuerpo, las mangas, el cuello y los puños en el armador." },
+      { "p": "¿Visten también al personal de salón?", "r": "Sí. Podemos hacer polos o camisas para salón con los mismos colores de la cocina." }
+    ] }
+]

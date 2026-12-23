@@ -1,3 +1,5 @@
 /vendor/
 .env
-/vendor/
+/config.php
+/_prueba/
+error_log

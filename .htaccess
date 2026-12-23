@@ -1,0 +1,73 @@
+# ============================================================
+# Apache | contexaz-web (versionado). Funciona igual en la raíz del dominio y en una subcarpeta local.
+# ============================================================
+Options -Indexes
+DirectoryIndex index.php index.html
+ErrorDocument 404 "No encontrado"
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# 1) Solo en producción: HTTPS y sin www (301)
+RewriteCond %{HTTP_HOST} ^www\.contexaz\.net$ [NC]
+RewriteRule ^ https://contexaz.net%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^contexaz\.net$ [NC]
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://contexaz.net%{REQUEST_URI} [R=301,L]
+
+# 2) La web anterior vivía en /web/: lleva a la nueva
+RewriteCond %{HTTP_HOST} ^contexaz\.net$ [NC]
+RewriteRule ^web(/.*)?$ https://contexaz.net/ [R=301,L]
+
+# 3) La versión anterior, para comparar: temp/old/ es estática y no se indexa
+RewriteRule ^temp/old(/.*)?$ - [L]
+
+# 4) Solo se sirve lo público; lo demás responde 404
+RewriteRule (^|/)\.(?!well-known/) - [R=404,L]
+RewriteRule ^(app|data|plantillas|docs|temp|vendor)(/|$) - [R=404,L]
+RewriteRule ^(VERSION|LICENSE|README\.md|CHANGELOG\.md|CLAUDE\.md|AGENTS\.md|config(\.example)?\.php|composer\.(json|lock)|package(-lock)?\.json)$ - [R=404,L]
+RewriteRule (^|/)(php\.ini|\.user\.ini|error_log)(\.|$) - [R=404,L]
+RewriteRule \.(md|bak|old|orig|save|swp|sql|zip|tar|gz|7z|rar|log|sh|mjs|py)$ - [R=404,L]
+RewriteRule \.(bak|old|orig|save|phpupgrader)(\.|$) - [R=404,L]
+
+# 5) Todo lo que no es un archivo lo resuelve index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Strict-Transport-Security "max-age=15552000" "expr=%{HTTPS} == 'on' && %{HTTP_HOST} == 'contexaz.net'"
+  # Propio: todo. Externo: mapa de Google, Turnstile (solo si se abre el formulario) y Google Analytics 4 (si hay ID)
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: blob: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self'; script-src 'self' https://challenges.cloudflare.com https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://www.google.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'" "expr=%{REQUEST_URI} !~ m#/temp/old/#"
+  Header always set X-Robots-Tag "noindex, nofollow" "expr=%{REQUEST_URI} =~ m#/temp/old#"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/javascript text/javascript application/json application/ld+json image/svg+xml
+</IfModule>
+AddType font/woff .woff
+AddType image/webp .webp
+AddType application/octet-stream .cx
+AddCharset utf-8 .txt .xml .css .js .svg
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|webp|jpe?g|png|svg|woff|cx)$">
+    <If "%{QUERY_STRING} =~ /(^|&)v=/">
+      Header set Cache-Control "public, max-age=31536000, immutable"
+    </If>
+  </FilesMatch>
+  <FilesMatch "\.woff$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+</IfModule>

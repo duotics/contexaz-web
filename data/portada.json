@@ -1,0 +1,26 @@
+{
+  "inicio": { "titulo": ["Fabricamos", "tu uniforme"], "texto": "Contexaz es una fábrica de confección textil en Azogues, Ecuador. Hacemos uniformes para escuelas, equipos, empresas, clínicas y talleres, con bordado y sublimado.", "boton": "Arma el tuyo", "boton2": "Escríbenos por WhatsApp" },
+  "lineas": { "titulo": "Qué confeccionamos" },
+  "bordado": { "titulo": "Pasión en cada puntada", "texto": "Bordamos con máquinas computarizadas. Escribe un nombre y mira cómo se cose.", "campo": "Tu nombre o el de tu empresa", "ejemplo": "Azogues" },
+  "proceso": { "titulo": "De tu idea a la prenda", "texto": "Te acompañamos desde la asesoría de imagen hasta la producción completa.",
+    "pasos": [
+      { "titulo": "Nos cuentas", "texto": "Envías tu idea, tu logo o el diseño del armador por WhatsApp." },
+      { "titulo": "Definimos", "texto": "Un asesor acuerda contigo prendas, colores, tallas, precio y fecha de entrega." },
+      { "titulo": "Cortamos", "texto": "Pasamos los moldes a la tela, talla por talla." },
+      { "titulo": "Cosemos", "texto": "Unimos las piezas y agregamos el bordado o el sublimado." },
+      { "titulo": "Entregamos", "texto": "Recibes tu pedido listo para usar." }
+    ] },
+  "clientes": { "titulo": "Quiénes ya visten Contexaz", "cifras": [ { "n": 400, "t": "clientes" }, { "n": 10000, "t": "prendas producidas" }, { "n": 50000, "t": "metros de tela cortada" } ],
+    "logos": [ ["b-010", "Unidad Educativa Luis Cordero"], ["b-008", "Unidad Educativa Luis Rogerio González"], ["b-009", "Unidad Educativa Juan Bautista Vásquez"], ["b-006", "Unidad Educativa UNE"], ["b-005", "Escuela Dolores Sucre"], ["b-007", "Escuela de Educación Básica San Francisco de Peleusí de Azogues"], ["b-001", "Escuela de Educación Básica Manuel Muñoz Cordero"], ["b-002", "Centro de Educación Inicial Alonso Torres"], ["b-003", "Centro de Educación Inicial María Montessori"], ["b-004", "Centro de Educación Inicial Colibrí"] ] },
+  "preguntas": { "titulo": "Antes de pedir", "lista": [
+      { "p": "¿Qué es Contexaz?", "r": "Contexaz (Confecciones Textiles Azogues) es una empresa de producción textil con sede en Azogues, provincia del Cañar, Ecuador. Fabrica uniformes y prendas personalizadas para instituciones educativas, equipos deportivos, empresas y personal de salud." },
+      { "p": "¿Qué tipo de uniformes fabrican?", "r": "Uniformes escolares, deportivos, corporativos y médicos, ropa de trabajo, uniformes de cocina y prendas personalizadas." },
+      { "p": "¿Cómo pido una cotización?", "r": "Arma tu uniforme en esta página y envía el mensaje por WhatsApp. También puedes escribir directamente al 098 319 7177 o llamar al (07) 224 2120. El precio depende de la prenda, la tela, la cantidad y el tipo de personalización." },
+      { "p": "¿Pueden poner el logo de mi empresa o institución?", "r": "Sí, bordado o sublimado. Envíanos el logo en la mejor calidad que tengas y te decimos qué técnica conviene." },
+      { "p": "¿Puedo pedir si todavía no tengo un diseño?", "r": "Sí. Damos asesoría personalizada: partimos de tus colores, tu logo o una foto de referencia y definimos el diseño contigo." },
+      { "p": "¿Lo que armo en la página es el diseño final?", "r": "No. Es una guía para que nos entendamos rápido. Un asesor confirma contigo el modelo, la tela, los tonos y las tallas antes de confeccionar." },
+      { "p": "¿Y si la prenda que busco no está en el armador?", "r": "Escríbenos igual. El armador muestra solo algunos ejemplos de lo que confeccionamos. Envía una foto o cuéntanos tu idea por WhatsApp, y un asesor te dice cómo la podemos hacer." },
+      { "p": "¿Dónde están ubicados?", "r": "En Azogues, en la calle 3 de Noviembre 6-15, entre Rivera y Luis Cordero." }
+    ] },
+  "contacto": { "titulo": ["¿Empezamos", "a coser?"], "texto": "Cuéntanos qué necesitas y un asesor lo ve contigo.", "boton": "Escribir por WhatsApp" }
+}

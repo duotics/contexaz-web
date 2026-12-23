@@ -1,0 +1,1 @@
+<section class="perdida"><div class="ancho"><h1>Aquí se cortó el hilo</h1><p class="grande">Esta página no existe o cambió de dirección.</p><p class="acciones"><a class="boton boton--tinta" href="<?= base() ?>">Volver al inicio</a><a class="enlace" href="<?= base() ?>#armar">Armar un uniforme</a></p></div></section>

@@ -1,0 +1,24 @@
+{
+  "titulo": "Arma tu uniforme",
+  "texto": "Muéstranos la idea. Un asesor define contigo el modelo final, la tela y el precio.",
+  "saludo": "Hola, Contexaz. Quiero cotizar este uniforme:",
+  "saludo_pedido": "Hola, Contexaz. Quiero cotizar este pedido:",
+  "inicial": "polo.corta.polo.pantalon.liso.1a2c5b.1a2c5b.ff5f00.b9a27c.0",
+  "prendas": [
+    { "id": "camiseta", "nombre": "Camiseta", "mangas": ["corta", "larga"], "cuellos": ["redondo", "v"], "cierre": "nada", "bolsillo": "nada" },
+    { "id": "polo", "nombre": "Polo", "mangas": ["corta", "larga"], "cuellos": ["polo"], "cierre": "polo", "bolsillo": "nada" },
+    { "id": "camisa", "nombre": "Camisa", "mangas": ["larga", "corta"], "cuellos": ["polo"], "cierre": "botones", "bolsillo": "pecho" },
+    { "id": "medica", "nombre": "Blusa médica", "mangas": ["corta"], "cuellos": ["v"], "cierre": "nada", "bolsillo": "bajos" },
+    { "id": "casaca", "nombre": "Casaca", "mangas": ["larga"], "cuellos": ["polo", "alto"], "cierre": "cierre", "bolsillo": "nada", "malla": "casaca" },
+    { "id": "filipina", "nombre": "Filipina de chef", "mangas": ["larga", "corta"], "cuellos": ["alto"], "cierre": "chef", "bolsillo": "nada" }
+  ],
+  "mangas": { "corta": "Manga corta", "larga": "Manga larga" },
+  "cuellos": { "redondo": "Cuello redondo", "v": "Cuello en V", "polo": "Cuello camisero", "alto": "Cuello alto" },
+  "abajo": { "no": "Solo la parte de arriba", "pantalon": "Con pantalón", "short": "Con pantaloneta" },
+  "disenos": { "liso": "Liso", "hombros": "Hombros", "franjas": "Franjas", "degrade": "Degradado", "rayas": "Rayas", "puntada": "Puntadas", "diagonal": "Diagonal" },
+  "zonas": { "cuerpo": "Cuerpo", "manga": "Mangas", "detalle": "Detalles", "abajo": "Pantalón" },
+  "colores": [ ["ffffff", "Blanco"], ["efe9dc", "Crudo"], ["a9aeb4", "Gris"], ["3a4149", "Gris oscuro"], ["111821", "Negro"], ["1a2c5b", "Azul marino"], ["1f55c4", "Azul"], ["8fc1ea", "Celeste"], ["0f7c86", "Turquesa"], ["12805c", "Verde"], ["d9f03a", "Verde neón"], ["ffc814", "Amarillo"], ["ff5f00", "Naranja"], ["d11f2d", "Rojo"], ["7a1730", "Vino"], ["ff2f7e", "Fucsia"], ["5b1fa6", "Morado"], ["b9a27c", "Beige"] ],
+  "tecnicas": { "bordado": "Bordado", "sublimado": "Sublimado", "asesoria": "Recomiéndenme" },
+  "modos": { "pendiente": "Aún no las tengo", "agrupado": "Por talla", "persona": "Por persona", "mixto": "Mixto" },
+  "tallas": ["XS", "S", "M", "L", "XL", "XXL"]
+}

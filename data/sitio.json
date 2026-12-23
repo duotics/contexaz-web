@@ -1,0 +1,18 @@
+{
+  "nombre": "Contexaz",
+  "nombre_largo": "Contexaz — Confecciones Textiles Azogues",
+  "eslogan": "Pasión en cada puntada",
+  "url": "https://contexaz.net/",
+  "titulo": "Fábrica de uniformes en Azogues, Ecuador | Contexaz",
+  "descripcion": "Fabricamos uniformes escolares, deportivos, corporativos, médicos y ropa de trabajo en Azogues. Arma el tuyo en 3D y pide tu cotización por WhatsApp.",
+  "whatsapp": { "numero": "593983197177", "visible": "098 319 7177" },
+  "telefono": { "numero": "+59372242120", "visible": "(07) 224 2120" },
+  "correo": "info@contexaz.net",
+  "direccion": { "calle": "3 de Noviembre 6-15, entre Rivera y Luis Cordero", "ciudad": "Azogues", "provincia": "Cañar", "pais": "Ecuador" },
+  "geo": { "lat": -2.7402092, "lng": -78.8486158 },
+  "mapa": "https://www.google.com/maps?cid=14816653020305503891",
+  "mapa_embed": "https://www.google.com/maps?cid=14816653020305503891&z=17&hl=es&output=embed",
+  "facebook": "https://www.facebook.com/Contexaz/",
+  "instagram": "https://www.instagram.com/contexaz2023/",
+  "ga4": ""
+}

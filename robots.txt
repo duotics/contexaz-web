@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /temp/
+
+Sitemap: https://contexaz.net/sitemap.xml
